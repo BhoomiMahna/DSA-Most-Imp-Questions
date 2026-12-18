@@ -145,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3903-smallest-stable-index-i](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/3903-smallest-stable-index-i) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
@@ -422,6 +423,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3499-maximize-active-section-with-trade-i](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Counting Sort
 |  |
 | ------- |
