@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Graph Theory
 |  |
 | ------- |
+| [1311-get-watched-videos-by-your-friends](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1311-get-watched-videos-by-your-friends) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2076-process-restricted-friend-requests](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/2076-process-restricted-friend-requests) |
 | [3310-remove-methods-from-project](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/3310-remove-methods-from-project) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1219-path-with-maximum-gold](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1219-path-with-maximum-gold) |
 | [1260-shift-2d-grid](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1260-shift-2d-grid) |
 | [1268-search-suggestions-system](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1268-search-suggestions-system) |
+| [1311-get-watched-videos-by-your-friends](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1311-get-watched-videos-by-your-friends) |
 | [1357-apply-discount-every-n-orders](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1386-cinema-seat-allocation) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -186,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0853-car-fleet](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/0853-car-fleet) |
 | [1202-smallest-string-with-swaps](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1202-smallest-string-with-swaps) |
 | [1268-search-suggestions-system](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1268-search-suggestions-system) |
+| [1311-get-watched-videos-by-your-friends](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1311-get-watched-videos-by-your-friends) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -294,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0720-longest-word-in-dictionary](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/0720-longest-word-in-dictionary) |
 | [1166-design-file-system](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1166-design-file-system) |
 | [1202-smallest-string-with-swaps](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1202-smallest-string-with-swaps) |
+| [1311-get-watched-videos-by-your-friends](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1311-get-watched-videos-by-your-friends) |
 | [1357-apply-discount-every-n-orders](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1386-cinema-seat-allocation) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -485,6 +489,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/0301-remove-invalid-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1202-smallest-string-with-swaps) |
+| [1311-get-watched-videos-by-your-friends](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1311-get-watched-videos-by-your-friends) |
 | [3310-remove-methods-from-project](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/3310-remove-methods-from-project) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Minimax
