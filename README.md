@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/0486-predict-the-winner) |
 | [0836-rectangle-overlap](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/0836-rectangle-overlap) |
+| [0837-new-21-game](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/0837-new-21-game) |
 | [0877-stone-game](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1140-stone-game-ii) |
 | [1199-minimum-time-to-build-blocks](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1199-minimum-time-to-build-blocks) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0097-interleaving-string](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/0097-interleaving-string) |
 | [0139-word-break](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/0139-word-break) |
 | [0486-predict-the-winner](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/0486-predict-the-winner) |
+| [0837-new-21-game](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/0837-new-21-game) |
 | [0877-stone-game](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/0940-distinct-subsequences-ii) |
 | [1140-stone-game-ii](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1140-stone-game-ii) |
@@ -500,6 +502,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Sliding Window
 |  |
 | ------- |
+| [0837-new-21-game](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/0837-new-21-game) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -566,4 +569,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Probability and Statistics
+|  |
+| ------- |
+| [0837-new-21-game](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/0837-new-21-game) |
 <!---LeetCode Topics End-->
