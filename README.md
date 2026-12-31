@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1311-get-watched-videos-by-your-friends](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1311-get-watched-videos-by-your-friends) |
+| [1791-find-center-of-star-graph](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1791-find-center-of-star-graph) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2076-process-restricted-friend-requests](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/2076-process-restricted-friend-requests) |
 | [3310-remove-methods-from-project](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/3310-remove-methods-from-project) |
