@@ -328,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/0278-first-bad-version) |
 | [1268-search-suggestions-system](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1268-search-suggestions-system) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -579,4 +580,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0837-new-21-game](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/0837-new-21-game) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
