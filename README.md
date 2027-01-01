@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0832-flipping-an-image](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/0832-flipping-an-image) |
 | [0853-car-fleet](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/0853-car-fleet) |
 | [0877-stone-game](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/0877-stone-game) |
+| [0909-snakes-and-ladders](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/0909-snakes-and-ladders) |
 | [1140-stone-game-ii](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1140-stone-game-ii) |
 | [1199-minimum-time-to-build-blocks](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1199-minimum-time-to-build-blocks) |
 | [1202-smallest-string-with-swaps](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1202-smallest-string-with-swaps) |
@@ -355,6 +356,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/0832-flipping-an-image) |
+| [0909-snakes-and-ladders](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/0909-snakes-and-ladders) |
 | [1219-path-with-maximum-gold](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1219-path-with-maximum-gold) |
 | [1260-shift-2d-grid](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1260-shift-2d-grid) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
@@ -491,6 +493,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/0301-remove-invalid-parentheses) |
+| [0909-snakes-and-ladders](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/0909-snakes-and-ladders) |
 | [1202-smallest-string-with-swaps](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1202-smallest-string-with-swaps) |
 | [1311-get-watched-videos-by-your-friends](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/1311-get-watched-videos-by-your-friends) |
 | [3310-remove-methods-from-project](https://github.com/BhoomiMahna/DSA-Most-Imp-Questions/tree/master/3310-remove-methods-from-project) |
